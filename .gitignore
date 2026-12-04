@@ -25,3 +25,9 @@ dist-ssr
 !.vscode/
 !.vscode/settings.json
 !.vscode/extensions.json
+
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
